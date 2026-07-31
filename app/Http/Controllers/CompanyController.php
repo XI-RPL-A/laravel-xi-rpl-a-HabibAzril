@@ -7,15 +7,15 @@ use Illuminate\Http\Request;
 class CompanyController extends Controller
 {
     public function index() {
-        return "<h1> Ini Educa Website </h1>";
+        return view('Company.index');
     }
-    public function categoryProduct($Siy){
+    public function categoryProduct($Siy = null){
     return 'Ini Halaman Product: ' . $Siy;
     }
     public function news($Siu = null) {
     return 'Ini halaman News ' . $Siu;
     }
-    public function program($slug) {
+    public function program($slug = null) {
         return 'Ini halaman Program ' . $slug;
     }
     public function aboutUs() {

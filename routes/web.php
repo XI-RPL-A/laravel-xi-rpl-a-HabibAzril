@@ -32,13 +32,13 @@ use Illuminate\Support\Facades\Route;
 Route::get('/', [CompanyController::class, 'index']);
 
 Route::prefix('category')->group(function () {
-    Route::get('/{siy}', [CompanyController::class, 'categoryProduct']);
+    Route::get('/{siy?}', [CompanyController::class, 'categoryProduct']);
 });
 
 Route::get('/news/{siu?}', [CompanyController::class, 'news']);
 
 Route::prefix('program')->group(function () {
-    Route::get('/{slug}', [CompanyController::class, 'program']);
+    Route::get('/{slug?}', [CompanyController::class, 'program']);
 });
 
 Route::get('/about', [CompanyController::class, 'aboutUs']);
